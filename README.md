@@ -1,16 +1,20 @@
-## Hi there 👋
+# Привет! Я Эльвина Яфарова
 
-<!--
-**Elvina642/Elvina642** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Junior Data Scientist · ML, DL, NLP, LLM, RecSys, CV
+[Telegram](https://t.me/Elvinafp) • [Email](mailto:elvina.yafarova2016@gmail.com)
 
-Here are some ideas to get you started:
+## Стек
+Python, PyTorch, Hugging Face, Transformers, sentence-transformers, scikit-learn, CatBoost, LightGBM, Pandas, NumPy, Polars, FastAPI, PostgreSQL, Qdrant, Docker, Git, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+[Модерация сложных нарушений в товарных объявлениях](https://github.com/Elvina642/marketplace-listing-moderation)
+
+[Персональное ранжирование | Avito ML cup 2026](https://github.com/Elvina642/AvitoML)
+
+[Predicting Stellar Class](https://www.kaggle.com/code/elvinayafarova/predicting-stellar-class)
+
+[CartPole-v1](https://github.com/Elvina642/cartpole-rl-lab)
+
+## Ещё без репозитория
+- **E-CUP 2026, контроль качества карточек.** Текст и фото, бан или не бан, комментарий. Локальный macro-F1 0,926.
+- **Перевод en→ru.** OPUS-100, MarianMT, sacreBLEU. Дообучение прервано, цифры BLEU нет.
